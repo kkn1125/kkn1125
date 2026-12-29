@@ -29,25 +29,25 @@
 
   <text x="110" y="84" class="eyebrow">PUBLIC CODE LANDSCAPE</text>
   <text x="108" y="126" class="heading">What I have built with</text>
-  <text x="108" y="154" class="muted">Owned public repositories · forks and archived projects excluded · updated 2026-12-28</text>
+  <text x="108" y="154" class="muted">Owned public repositories · forks and archived projects excluded · updated 2026-12-29</text>
 
   <g transform="translate(720 76)">
     <text x="0" y="25" class="stat">208</text>
     <text x="0" y="50" class="stat-label">repositories</text>
     <text x="150" y="25" class="stat">35</text>
     <text x="150" y="50" class="stat-label">languages</text>
-    <text x="300" y="25" class="stat">32.7 MB</text>
+    <text x="300" y="25" class="stat">32.8 MB</text>
     <text x="300" y="50" class="stat-label">code indexed</text>
   </g>
 
   <g clip-path="url(#language-bar)">
-    <rect x="140" y="203" width="266.58" height="18" fill="#F7DF1E"/>
-<rect x="406.57764676901843" y="203" width="257.06" height="18" fill="#3178C6"/>
-<rect x="663.6348250124313" y="203" width="124.25" height="18" fill="#555555"/>
-<rect x="787.8868517681688" y="203" width="99.22" height="18" fill="#E34C26"/>
-<rect x="887.1019286774938" y="203" width="51.16" height="18" fill="#3572A5"/>
-<rect x="938.2574984474943" y="203" width="43.85" height="18" fill="hsl(65 70% 62%)"/>
-<rect x="982.1102764710222" y="203" width="23.21" height="18" fill="#563D7C"/>
+    <rect x="140" y="203" width="266.23" height="18" fill="#F7DF1E"/>
+<rect x="406.23292047986575" y="203" width="257.91" height="18" fill="#3178C6"/>
+<rect x="664.1473867278598" y="203" width="124.09" height="18" fill="#555555"/>
+<rect x="788.238736320218" y="203" width="99.09" height="18" fill="#E34C26"/>
+<rect x="887.3255127298369" y="203" width="51.09" height="18" fill="#3572A5"/>
+<rect x="938.4149304051286" y="203" width="43.80" height="18" fill="hsl(65 70% 62%)"/>
+<rect x="982.2109999775905" y="203" width="23.18" height="18" fill="#563D7C"/>
   </g>
 
   <text x="140" y="256" class="section">LANGUAGE MIX</text>
@@ -55,10 +55,10 @@
   
         <circle cx="145" cy="263" r="5" fill="#F7DF1E"/>
         <text x="160" y="268" class="label">JavaScript</text>
-        <text x="385" y="268" text-anchor="end" class="value">29.0%</text>
+        <text x="385" y="268" text-anchor="end" class="value">28.9%</text>
         <circle cx="145" cy="307" r="5" fill="#3178C6"/>
         <text x="160" y="312" class="label">TypeScript</text>
-        <text x="385" y="312" text-anchor="end" class="value">27.9%</text>
+        <text x="385" y="312" text-anchor="end" class="value">28.0%</text>
         <circle cx="145" cy="351" r="5" fill="#555555"/>
         <text x="160" y="356" class="label">C</text>
         <text x="385" y="356" text-anchor="end" class="value">13.5%</text>
