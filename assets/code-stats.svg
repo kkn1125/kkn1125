@@ -29,7 +29,7 @@
 
   <text x="110" y="84" class="eyebrow">PUBLIC CODE LANDSCAPE</text>
   <text x="108" y="126" class="heading">What I have built with</text>
-  <text x="108" y="154" class="muted">Owned public repositories · forks and archived projects excluded · updated 2026-12-30</text>
+  <text x="108" y="154" class="muted">Owned public repositories · forks and archived projects excluded · updated 2026-12-31</text>
 
   <g transform="translate(720 76)">
     <text x="0" y="25" class="stat">208</text>
@@ -41,13 +41,13 @@
   </g>
 
   <g clip-path="url(#language-bar)">
-    <rect x="140" y="203" width="266.23" height="18" fill="#F7DF1E"/>
-<rect x="406.23292047986575" y="203" width="257.91" height="18" fill="#3178C6"/>
-<rect x="664.1473867278598" y="203" width="124.09" height="18" fill="#555555"/>
-<rect x="788.238736320218" y="203" width="99.09" height="18" fill="#E34C26"/>
-<rect x="887.3255127298369" y="203" width="51.09" height="18" fill="#3572A5"/>
-<rect x="938.4149304051286" y="203" width="43.80" height="18" fill="hsl(65 70% 62%)"/>
-<rect x="982.2109999775905" y="203" width="23.18" height="18" fill="#563D7C"/>
+    <rect x="140" y="203" width="266.25" height="18" fill="#F7DF1E"/>
+<rect x="406.24753637255753" y="203" width="257.96" height="18" fill="#3178C6"/>
+<rect x="664.2072337626462" y="203" width="124.06" height="18" fill="#555555"/>
+<rect x="788.2695847126136" y="203" width="99.06" height="18" fill="#E34C26"/>
+<rect x="887.3332057451317" y="203" width="51.08" height="18" fill="#3572A5"/>
+<rect x="938.4106844435489" y="203" width="43.79" height="18" fill="hsl(65 70% 62%)"/>
+<rect x="982.1965194060737" y="203" width="23.17" height="18" fill="#563D7C"/>
   </g>
 
   <text x="140" y="256" class="section">LANGUAGE MIX</text>
